@@ -1,0 +1,30 @@
+<svg width="720" height="900" viewBox="0 0 720 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="720" height="900" fill="#0B1320"/>
+  <rect width="720" height="900" fill="url(#bg)"/>
+  <path d="M0 0H720V900H0V0Z" fill="url(#vignette)"/>
+  <circle cx="360" cy="300" r="122" fill="#D7DCE4"/>
+  <path d="M226 718C237.5 574.5 290 502 360 502C430 502 482.5 574.5 494 718H226Z" fill="#E8EAEE"/>
+  <path d="M200 900V696C200 606.53 271.53 534 360 534C448.47 534 520 606.53 520 696V900H200Z" fill="#141821"/>
+  <path d="M262 900L320 575H400L458 900H262Z" fill="#F4F4F2"/>
+  <path d="M336 596L360 566L384 596L371 668H349L336 596Z" fill="#D4AF37"/>
+  <path d="M210 900V670C235 592 287 544 347 535L300 900H210Z" fill="#0A0B0F"/>
+  <path d="M510 900V670C485 592 433 544 373 535L420 900H510Z" fill="#0A0B0F"/>
+  <path d="M224 178C268 108 323 76 388 82C468 89 527 150 535 232C541 292 519 346 480 386C480 386 491 329 472 260C453 191 393 159 323 173C276 183 242 205 224 178Z" fill="#17120D"/>
+  <path d="M237 248C248 191 295 155 360 155C432 155 483 202 489 275C493 326 475 380 440 410C412 435 385 444 360 444C335 444 308 435 280 410C245 380 227 326 237 248Z" fill="#ECEFF3"/>
+  <path d="M228 264C240 199 288 158 360 158C432 158 480 199 492 264C480 215 429 187 360 187C291 187 240 215 228 264Z" fill="#21170F"/>
+  <path d="M222 312C222 342 238 367 256 367C263 367 269 363 273 356C258 331 250 302 251 271C235 272 222 289 222 312Z" fill="#D9DEE6"/>
+  <path d="M498 312C498 342 482 367 464 367C457 367 451 363 447 356C462 331 470 302 469 271C485 272 498 289 498 312Z" fill="#D9DEE6"/>
+  <path d="M238 770H482" stroke="#D4AF37" stroke-width="6" stroke-linecap="round"/>
+  <path d="M278 803H442" stroke="#D4AF37" stroke-opacity=".55" stroke-width="4" stroke-linecap="round"/>
+  <defs>
+    <radialGradient id="bg" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(360 308) rotate(90) scale(590 472)">
+      <stop stop-color="#243A5A"/>
+      <stop offset=".54" stop-color="#12233E"/>
+      <stop offset="1" stop-color="#060B13"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(360 420) rotate(90) scale(560 440)">
+      <stop stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity=".42"/>
+    </radialGradient>
+  </defs>
+</svg>
