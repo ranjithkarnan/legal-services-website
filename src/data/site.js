@@ -2,7 +2,7 @@ import { contactConfig, createDirectWhatsAppUrl } from "../config/contactConfig.
 
 export const advocate = {
   name: "M. Tamilselvan, B.Com., LLB",
-  title: "Advocate - High Court",
+  title: "Advocate - Madras High Court",
   court: "Madras High Court",
   location: "Korukkupet, Chennai, Tamil Nadu",
   phones: ["7418787369", "9080276545"],

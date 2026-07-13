@@ -7,7 +7,7 @@ export default function Footer() {
   return (
     <footer className="site-footer">
       <div className="footer-grid">
-        <div>
+        <div className="footer-advocate-info">
           <h2>{advocate.name}</h2>
           <p>{advocate.title}</p>
           <p>{advocate.court}</p>
@@ -69,7 +69,7 @@ export default function Footer() {
             </div>
           </div>
         </div>
-        <div>
+        <div className="footer-practice-areas">
           <h3>Practice Areas</h3>
           {practiceAreas.slice(0, 6).map((area) => (
             <Link key={area.slug} to={`/practice-areas/${area.slug}`}>
@@ -77,7 +77,7 @@ export default function Footer() {
             </Link>
           ))}
         </div>
-        <div>
+        <div className="footer-recent-blogs">
           <h3>Recent Blogs</h3>
           {blogPosts.slice(0, 4).map((post) => (
             <Link key={post.slug} to={`/resources/${post.slug}`}>
@@ -85,7 +85,7 @@ export default function Footer() {
             </Link>
           ))}
         </div>
-        <div>
+        <div className="footer-quick-links">
           <h3>Quick Links</h3>
           <Link to="/about">About Advocate</Link>
           <Link to="/practice-areas">Practice Areas</Link>

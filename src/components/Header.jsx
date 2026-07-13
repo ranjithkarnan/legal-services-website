@@ -50,9 +50,14 @@ export default function Header() {
         ))}
       </nav>
       <div className="header-actions">
-        <Link className="header-contact-button" to="/contact">
-          Request Consultation
-        </Link>
+        <a
+          className="header-contact-button"
+          href={`tel:+91${advocate.phones[0]}`}
+          aria-label={`Call Advocate M. Tamilselvan at +91 ${advocate.phones[0]}`}
+        >
+          <Icon name="phone" />
+          <span>+91 {advocate.phones[0]}</span>
+        </a>
       </div>
     </header>
   );
