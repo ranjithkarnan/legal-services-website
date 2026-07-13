@@ -20,6 +20,12 @@ import {
 } from "../config/contactConfig.js";
 import advocateProfile from "../assets/advocate-profile.svg";
 import heroImage from "../assets/legal-hero.png";
+import highlightCivil from "../assets/highlight-civil.png";
+import highlightConsultation from "../assets/highlight-consultation.png";
+import highlightDocumentation from "../assets/highlight-documentation.png";
+import highlightHighCourt from "../assets/highlight-high-court.png";
+import highlightProperty from "../assets/highlight-property.png";
+import highlightRepresentation from "../assets/highlight-representation.png";
 
 const heroHeading = "Justice Through Knowledge, Integrity & Dedication";
 const heroHeadingWords = heroHeading.split(" ");
@@ -27,36 +33,42 @@ const highlightCards = [
   {
     icon: "court",
     title: "Representing Clients",
+    image: highlightRepresentation,
     description:
       "Professional legal representation with careful attention to each client's matter."
   },
   {
     icon: "columns",
     title: "High Court Matters",
+    image: highlightHighCourt,
     description:
       "Guidance and representation for matters connected with the Madras High Court."
   },
   {
     icon: "document",
     title: "Legal Documentation",
+    image: highlightDocumentation,
     description:
       "Assistance with legal notices, agreements, documents, and verification support."
   },
   {
     icon: "people",
     title: "Confidential Consultation",
+    image: highlightConsultation,
     description:
       "Private and respectful consultation to understand your concern and possible next steps."
   },
   {
     icon: "document",
     title: "Property Verification",
+    image: highlightProperty,
     description:
       "Support for reviewing property documents and identifying legal concerns before decisions."
   },
   {
     icon: "scales",
     title: "Civil Litigation",
+    image: highlightCivil,
     description:
       "Legal support for civil disputes, claims, notices, and court-related proceedings.  "
   }
@@ -201,7 +213,7 @@ export default function Home() {
           <h2>Structured legal support for important matters</h2>
         </div>
         <div className="trust-grid">
-          {highlightCards.map(({ icon, title, description }, index) => (
+          {highlightCards.map(({ icon, title, image, description }, index) => (
             <article
               className={`trust-item flip-card${activeHighlight === index ? " is-flipped" : ""}`}
               key={title}
@@ -214,8 +226,16 @@ export default function Home() {
             >
               <div className="flip-card-inner">
                 <div className="flip-card-front">
-                  <Icon name={icon} />
-                  <h3>{title}</h3>
+                  <img
+                    className="highlight-card-image"
+                    src={image}
+                    alt=""
+                    aria-hidden="true"
+                  />
+                  <div className="highlight-card-title">
+                    <Icon name={icon} />
+                    <h3>{title}</h3>
+                  </div>
                 </div>
                 <div className="flip-card-back">
                   <h3>{title}</h3>
